@@ -91,7 +91,6 @@ There is also a settings option to define a directory (e.g. Themes) under the Mo
 ::* Battle of the Moors.ext
 ::
 ::<small>In the examples above, ".ext" is any valid audio file supported by TvTunes. Remember, you can also just have a tvtunes.nfo file pointing to a directory which contains the whole OST of the movie. Supported audio extensions refer to the extensions configured in TvTunes settings.</small>
-<br />
 
 == Screensaver ==
 TvTunes has a companion addon that provides a screensaver that can display images and play themes in the background:
