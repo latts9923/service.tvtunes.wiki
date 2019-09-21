@@ -200,8 +200,6 @@ If a skin (or other Add-on) wishes to work out if TvTunes is currently playing a
 </source>
 This can be useful if you wish to stop things like "Music Visualizations" while the theme is playing.
 <br />
-Note: In Pre 5.0 versions of TvTunes, this variable was called TvTunesIsAlive.
-<br />
 === Blocking Theme Playing ===
 If you wish to stop TvTunes from playing a theme, then you can set the value "TvTunesBlocked":
 <source lang="xml">
