@@ -247,6 +247,6 @@ If you have a video theme and set it to loop, when it starts the second playing 
 If reporting a problem, please also provide a debug log. To do this you need to enable BOTH:
 * Kodi logging from the main setting menu
 * TvTunes debug from the TvTunes Add-on settings menu
-Please do not paste the log into the forum thread, just link to it.
+Please do not paste the log into the forum thread...just link to it.
 <br />
 
