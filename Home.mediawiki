@@ -1,4 +1,4 @@
-[[https://github.com/robwebset/script.tvtunes/raw/master/icon.png]]
+[https://github.com/robwebset/script.tvtunes/raw/master/icon.png]
 
 == Introduction ==
 TvTunes will play themes while browsing your Kodi library.
