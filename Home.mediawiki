@@ -233,7 +233,6 @@ But please ensure you also clear the property when the plugin no longer needs to
 xbmcgui.Window( 12000 ).clearProperty( "TvTunesContinuePlaying" )
 </source>
 <br />
-
 == Known Issues ==
 There are currently the following known issue that can not currently be fixed, please do not raise an Issue for these, as there is currently nothing that can be done about this.
 
