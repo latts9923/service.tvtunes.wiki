@@ -191,7 +191,7 @@ This section details all the settings options for TvTunes
 == Skins And Add-on Customizations ==
 No skin changes are required in order to use TvTunes.
 <br />
-The following information is aimed at skinners and show what the TvTunes changes in Confluence could be to add specific additional features.
+The following information is aimed at skinners and shows what the TvTunes changes in Confluence could be to add specific additional features.
 
 === TvTunes Active Detection ===
 If a skin (or other Addon) wishes to work out if TvTunes is currently playing a theme (and maybe not show something if TvTunes is running), then a check can be made to see if the PlayingBackgroundMedia value is set: 
