@@ -165,7 +165,7 @@ This section details all the settings options for TvTunes
 :'''Support themes in sub directories'''
 ::Allows you to define the name of a sub directory where the themes will be stored under each movie in the video library
 :'''Change File Types'''
-::Allows the selection of which file types are supported for theme files i.e. mp3, flac, wav
+::Allows the selection of which file types are supported for theme files (i.e. mp3, flac, wav)
 :'''When A Video Theme Exists'''
 ::Allows you to select what to do when a video theme is encountered. The options are "Mix With Audio Themes", "Play Video Themes First" and "Only Play Video Themes"
 :'''- Repeat Single Audio Theme After Video'''
