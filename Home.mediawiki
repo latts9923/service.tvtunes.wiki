@@ -210,7 +210,6 @@ But please ensure you also clear the property when the plugin no longer needs to
 <source lang="xml">
 xbmcgui.Window(10025).clearProperty( "TvTunesBlocked" )
 </source>
-<br />
 === Custom Windows ===
 By Default TvTunes will only activate when in the official "Videos" section. If you have a custom Window in a skin or Add-on that you with a theme to be activated for, then you can add the following line to your window-xml file in addition to the previously detailed onLoad action.
 
