@@ -237,7 +237,7 @@ xbmcgui.Window( 12000 ).clearProperty( "TvTunesContinuePlaying" )
 There are currently the following known issues that can not be fixed. Please do not raise an issue for these, as there is currently nothing that can be done about this.
 
 === Setting: Store tunes in a custom path ===
-There is an issue with storing all the themes in a custom path if you use TvTunes to play themes for both TV Shows and Movies. This can occur when you have a TV Show and a Movie with the same name, as it will store them in the same sub-directory. This is a legacy setting that has been in TvTunes a while, ideally the TV Shows and Movies would be stored in different location, however making this change now would break existing users.
+There is an issue with storing all the themes in a custom path if you use TvTunes to play themes for both TV Shows and Movies. This can occur when you have a TV Show and a Movie with the same name, as it will store them in the same sub-directory. This is a legacy setting that has been in TvTunes a while. Ideally, the TV Shows and Movies would be stored in different location, however making this change now would break existing users.
 
 === Video Themes And Looping ===
 If you have a video theme and set it to loop then when it starts the second playing of a video theme, it will flash up full screen. This is a Kodi issue detailed on the following bug report: [http://trac.kodi.tv/ticket/16013 TRAC-16013]
