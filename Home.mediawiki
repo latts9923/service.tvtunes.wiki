@@ -161,7 +161,7 @@ This section details all the settings options for TvTunes
 :'''Use Protected SMB Share'''
 ::Allows you to define a username and password when accessing themes via an SMB share
 :'''Store tunes in a custom path'''
-::Allows you to specify a location where the themes will be stores (i.e. not embeded within your Video collection)
+::Allows you to specify a location where the themes will be stored (i.e. not embedded within your Video collection)
 :'''Support themes in sub directories'''
 ::Allows you to define the name of a sub directory where the themes will be stored under each movie in the video library
 :'''Change File Types'''
