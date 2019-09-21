@@ -79,15 +79,15 @@ There is also a settings option to define a directory (e.g. Themes) under the Mo
 ::
 ::Regardless of how they are named and the file structure you have selected to use in TvTunes (Video folder, Themes folder or Custom path), TvTunes will play all audio files, which extensions are supported by TvTunes, as long as they include the string "theme" in their names. There is an additional feature provided only by the "Themes" folder, which allow you to even ignore the string "theme" in the names. 
 ::
-::For example, all the following audio files will be played by TvTunes as themes for Maleficient (2014) regardless of the TvTunes' file system chosen:
+::For example, all the following audio files will be played by TvTunes as themes for Maleficent (2014) regardless of the TvTunes' file system chosen:
 ::* Maleficent (2014) 1080p BRRip H264 AAC-theme.ext
-::* Theme - Meleficient Suite.ext
+::* Theme - Maleficent Suite.ext
 ::* The Curse Won't Reverse theme.ext
 ::* Arthemesia.ext (this will play too ;-))
 ::* Theme.ext, theme1.ext, theme2.ext, theme3.ext, etc.
 ::
 ::And if the themes are within the Themes folder, the following will also be played:
-::* Maleficient Suite.ext
+::* Maleficent Suite.ext
 ::* Battle of the Moors.ext
 ::
 ::<small>Obs. where .ext is any valid audio file supported by TvTunes. Remember you can also just have a tvtunes.nfo file pointing to a directory which contains the whole OST of the movie. Supported audio extensions refer to the extensions configured in TvTunes settings.</small>
