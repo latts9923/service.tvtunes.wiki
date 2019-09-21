@@ -10,7 +10,7 @@ The "Theme Browser" enables you to look at which Movies/TV Shows/Music Videos yo
 # Videos -> Addons -> TvTunes
 <br />
 == Video Themes ==
-If you are using video themes and are storing them with your main videos (i.e. theme.avi) then you will need to ensure that they are not picked up when you run the scraper to load your videos into the library. To ensure they are not picked up you can add the following to the [http://kodi.wiki/view/Advancedsettings.xml advanced settings]
+If you are using video themes and are storing them with your main videos (i.e. theme.avi) then you will need to ensure that they are not picked up when you run the scraper to load your videos into the library. To ensure they are not picked up you can add the following to the [[http://kodi.wiki/view/Advancedsettings.xml advanced settings]]
 
 <source lang="xml">
 <advancedsettings>
