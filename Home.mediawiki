@@ -188,7 +188,7 @@ This section details all the settings options for TvTunes
 
 <br />
 
-== Skins And Addon Customisations ==
+== Skins And Add-on Customizations ==
 No skin changes are required in order to use TvTunes.
 <br />
 The following information is aimed at skinners and show what the TvTunes changes in Confluence could be to add specific additional features.
