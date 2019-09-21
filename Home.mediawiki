@@ -7,7 +7,7 @@ TvTunes will play themes while browsing your Kodi library.
 The "Theme Browser" enables you to look at which Movies/TV Shows/Music Videos you already have themes available for. You can load the theme browser in the following ways:
 
 # From the System Menu -> Add-ons -> My Add-ons -> Video Add-ons -> TvTunes
-# Videos -> Addons -> TvTunes
+# Videos -> Add-ons -> TvTunes
 <br />
 == Video Themes ==
 If you are using video themes and are storing them with your main videos (i.e. theme.avi) then you will need to ensure that they are not picked up when you run the scraper to load your videos into the library. To ensure they are not picked up you can add the following to the [http://kodi.wiki/view/Advancedsettings.xml advanced settings]...
@@ -93,7 +93,7 @@ There is also a settings option to define a directory (e.g. Themes) under the Mo
 ::<small>In the examples above, ".ext" is any valid audio file supported by TvTunes. Remember, you can also just have a tvtunes.nfo file pointing to a directory which contains the whole OST of the movie. Supported audio extensions refer to the extensions configured in TvTunes settings.</small>
 
 == Screensaver ==
-TvTunes has a companion addon that provides a screensaver that can display images and play themes in the background:
+TvTunes has a companion Add-on that provides a screensaver that can display images and play themes in the background:
 
 [https://github.com/latts9923/screensaver.tvtunes TvTunesScreensaver]
 <br />
@@ -194,7 +194,7 @@ No skin changes are required in order to use TvTunes.
 The following information is aimed at skinners and shows what the TvTunes changes in Confluence could be to add specific additional features.
 
 === TvTunes Active Detection ===
-If a skin (or other Addon) wishes to work out if TvTunes is currently playing a theme (and maybe not show something if TvTunes is running), then a check can be made to see if the PlayingBackgroundMedia value is set: 
+If a skin (or other Add-on) wishes to work out if TvTunes is currently playing a theme (and maybe not show something if TvTunes is running), then a check can be made to see if the PlayingBackgroundMedia value is set: 
 <source lang="xml">
 <visible>IsEmpty(Window(10025).Property(PlayingBackgroundMedia))</visible>
 </source>
@@ -214,7 +214,7 @@ xbmcgui.Window(10025).clearProperty( "TvTunesBlocked" )
 </source>
 <br />
 === Custom Windows ===
-By Default TvTunes will only activate when in the official "Videos" section. If you have a custom Window in a skin or Addon that you with a theme to be activated for, then you can add the following line to your window-xml file in addition to the previously detailed onLoad action.
+By Default TvTunes will only activate when in the official "Videos" section. If you have a custom Window in a skin or Add-on that you with a theme to be activated for, then you can add the following line to your window-xml file in addition to the previously detailed onLoad action.
 
 For Movie Themes add:
 <source lang="xml">
@@ -227,7 +227,7 @@ For TV Themes add:
 </source>
 <br />
 <br />
-If you have an addon that is migrating between screens and you want to ensure that TvTunes does not have a break in playing, you can set a property on the home screen to force playing of an existing track continues. This can be done by:
+If you have an Add-on that is migrating between screens and you want to ensure that TvTunes does not have a break in playing, you can set a property on the home screen to force playing of an existing track continues. This can be done by:
 <source lang="xml">
 xbmcgui.Window( 12000 ).setProperty( "TvTunesContinuePlaying", "True" )
 </source>
@@ -251,7 +251,7 @@ If you have a video theme and set it to loop then when it starts the second play
 == Debugging ==
 If reporting a problem, please also provide a debug log. To do this you need to enable BOTH:
 * Kodi logging from the main setting menu
-* TvTunes debug from the TvTunes addon settings menu
+* TvTunes debug from the TvTunes Add-on settings menu
 Please do not paste the log into the forum thread, just link to it.
 <br />
 
