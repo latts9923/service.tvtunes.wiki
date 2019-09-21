@@ -65,7 +65,7 @@ If you wish to store your own theme files with each video and have TvTunes play 
 <br />
 The search order for themes is:
 # Themes in the same directory as the video file
-# (If no theme found) search for themes in the parent directory
+# If no theme found, search for themes in the parent directory
 This allows for nested directories where seasons of TV Series are in separate directories, but all wish to use the same theme. It is also possible to store themes in a "Series directory" under a given TV Show, this can allow you to have different themes for each series of a given show.
 <br />
 <br />
