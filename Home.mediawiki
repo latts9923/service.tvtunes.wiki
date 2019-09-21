@@ -223,7 +223,6 @@ For TV Themes add:
 <onload>SetProperty("TvTunesSupported", "TvShows")</onload>
 </source>
 <br />
-<br />
 If you have an Add-on that is migrating between screens and you want to ensure that TvTunes does not have a break in playing, you can set a property on the home screen to force playing of an existing track continues. This can be done by:
 <source lang="xml">
 xbmcgui.Window( 12000 ).setProperty( "TvTunesContinuePlaying", "True" )
