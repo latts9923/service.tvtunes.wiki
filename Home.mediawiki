@@ -90,7 +90,7 @@ There is also a settings option to define a directory (e.g. Themes) under the Mo
 ::* Maleficent Suite.ext
 ::* Battle of the Moors.ext
 ::
-::<small>Obs. where .ext is any valid audio file supported by TvTunes. Remember you can also just have a tvtunes.nfo file pointing to a directory which contains the whole OST of the movie. Supported audio extensions refer to the extensions configured in TvTunes settings.</small>
+::<small>In the examples above, ".ext" is any valid audio file supported by TvTunes. Remember you can also just have a tvtunes.nfo file pointing to a directory which contains the whole OST of the movie. Supported audio extensions refer to the extensions configured in TvTunes settings.</small>
 <br />
 
 == Screensaver ==
