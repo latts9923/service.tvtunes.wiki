@@ -139,7 +139,7 @@ This section details all the settings options for TvTunes
 :'''Fade tune out when exiting'''
 ::When it is time to stop playing the theme, fade it out
 :'''Fade in tune when starting'''
-::When a theme starts playing, fade the it in so it starts very quietly
+::When a theme starts playing, fade it in so it starts very quietly
 :'''Shuffle multiple tracks'''
 ::When there are multiple themes, play them in a random order
 :'''Random start time'''
